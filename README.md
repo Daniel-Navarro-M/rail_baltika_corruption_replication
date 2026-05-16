@@ -7,6 +7,8 @@
 **Instructor:** Mihaly Fazekas
 **Date:** December 2025
 
+[**View the full presentation deck →**](docs/corruption_presentation_rail_baltika.pdf)
+
 ---
 
 This repository contains the replication code and data for a CEU course project
