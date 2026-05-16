@@ -1,0 +1,29 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.Ruserdata
+*.Rcheck/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Renv / packrat (not used here, but defensive)
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/staging/
+packrat/lib*/
+packrat/src/
+
+# Raw TED yearly exports — too large for git; rebuild locally.
+# The shipped processed RData (data/processed/) IS tracked.
+/data/raw/data-lv-*.csv
+
+# Editor backup files
+*~
+*.swp
+*.swo
